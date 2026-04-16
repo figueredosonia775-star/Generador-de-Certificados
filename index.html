@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Generador de Certificados Pro</title>
+    <!-- Google Fonts para estilo de diploma -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Poppins:wght@300;400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <!-- Librería html2pdf.js -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+</head>
+<body>
+
+    <div class="main-container">
+        <!-- Panel de Control (Formulario) -->
+        <aside class="sidebar no-print">
+            <h2>Configuración del Certificado</h2>
+            <div class="form-group">
+                <label for="input-nombre">Nombre del Participante:</label>
+                <input type="text" id="input-nombre" placeholder="Nombre completo">
+            </div>
+            <div class="form-group">
+                <label for="input-curso">Nombre del Curso:</label>
+                <input type="text" id="input-curso" placeholder="Ej. Programación Web">
+            </div>
+            <div class="form-group">
+                <label for="input-fecha">Fecha de Emisión:</label>
+                <input type="date" id="input-fecha">
+            </div>
+            
+            <button id="btn-download" class="btn-primary">Descargar PDF</button>
+        </aside>
+
+        <!-- Área de Vista Previa -->
+        <main class="preview-area">
+            <!-- Bloque HTML Obligatorio -->
+            <div id="certificado">
+                <h1>Certificado</h1>
+                <p id="nombre"></p>
+                
+                <!-- Elementos adicionales requeridos por la consigna -->
+                <div class="cert-extra">
+                    <p class="cert-text">Por haber completado con éxito el curso de:</p>
+                    <h3 id="view-curso">--</h3>
+                    <p class="cert-date">Fecha: <span id="view-fecha">--/--/----</span></p>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
